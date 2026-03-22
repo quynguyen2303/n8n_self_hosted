@@ -1,0 +1,27 @@
+# Environment
+.env
+.env.local
+
+# Docker volumes (if stored locally)
+postgres_data/
+redis_data/
+n8n_data/
+
+# Backups (large files)
+backups/*.sql
+backups/*.gz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# n8n local files
+local-files/*
+!local-files/.gitkeep
+
+# Claude Code local overrides
+CLAUDE.local.md

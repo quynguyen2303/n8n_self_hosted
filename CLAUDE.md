@@ -24,6 +24,7 @@ Two modes:
 - View logs: `docker compose logs -f n8n`
 - Scale workers: `docker compose up -d --scale n8n-worker=3`
 - Backup DB: `./scripts/backup.sh`
+- Backup cloud n8n workflows: `./scripts/backup_cloud.sh`
 - Restore DB: `./scripts/restore.sh <backup-file>`
 - Migrate from GCP: `./scripts/migrate.sh`
 
